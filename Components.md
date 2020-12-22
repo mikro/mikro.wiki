@@ -30,7 +30,8 @@ mikro.subscribe("hello", (err, message) => {
 ## Configuration
 The configuration is a simple object property that is managed by the framework and should not be directly accessed. It is automatically held up to date. Configuration changes can be made by everyone with access to the internal Redis service. For more on that [see here](#missing).  
 
-###API
+### API
+
 **config**
 Gets the configuration on the given key. This will only return a string-type object at the moment and will return a provided default value if the key has not been set. This can be overloaded with an expected return type. If conversion fails, an error will be returned.
 ```typescript
