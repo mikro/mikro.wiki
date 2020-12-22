@@ -32,7 +32,7 @@ The configuration is a simple object property that is managed by the framework a
 
 ### API
 
-**config**
+**config**  
 Gets the configuration on the given key. This will only return a string-type object at the moment and will return a provided default value if the key has not been set. This can be overloaded with an expected return type. If conversion fails, an error will be returned.
 ```typescript
 type config = (key: string, default: any) => string
